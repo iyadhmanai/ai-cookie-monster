@@ -34,39 +34,33 @@ LCD displays “I’m totally biased”
 LEDs turn off progressively
 LCD returns to “Feed me!”
 
-Hardware Requirements
-Arduino Uno (or compatible board)
-Grove RGB LCD (rgb_lcd library required)
-28BYJ-48 or similar 4-wire stepper motor + ULN2003 driver
-5 LEDs
-Push buttons:
-YES (bias accept)
-NO (refuse)
-CW / CCW (manual motor control)
-Resistors for LEDs
-Breadboard / wiring
-Pin Connections
-Stepper Motor
+Hardware Requirements:
+- Arduino Uno (or compatible board)
+- Grove RGB LCD (rgb_lcd library required)
+- 28BYJ-48 or similar 4-wire stepper motor + ULN2003 driver
+- 5 LEDs
+- Push buttons:
+    -- YES (bias accept)
+    -- NO (refuse)
+- Resistors for LEDs
+- Breadboard / wiring
+- Pin Connections
+- Stepper Motor
 
 
-Libraries Used
+Libraries Used:
 Wire.h
 rgb_lcd.h
-
 Install the Grove LCD library via Library Manager if needed.
 
-How It Works
+How It Works ? 
 
 The device begins with
-“Hey there / Feed me!”
-
-The user scrolls through statements (handled externally) and chooses:
-
-YES → LED lights up, representing accepted bias
-
-NO → LCD shows “Permission to press DENIED”
-
-Each YES increases the bias level until the system is overwhelmed.
+1. “Hey there / Feed me!”
+2. The user scrolls through statements (handled externally) and chooses:
+3. YES → LED lights up, representing accepted bias
+4. NO → LCD shows “Permission to press DENIED”
+5. Each YES increases the bias level until the system is overwhelmed.
 
 On full bias:
 - LCD flashes random colors
