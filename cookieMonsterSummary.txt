@@ -1,0 +1,24 @@
+Wiring Summary
+1️- Stepper Motor (28BYJ-48 + ULN2003)
+•	ULN2003 IN1 → Arduino 8
+•	IN2 → 9
+•	IN3 → 10
+•	IN4 → 11
+•	VCC → 5V, GND → GND
+2️-  Buttons
+•	CW button → pin 2, CCW butdton → pin 3 (up and down) 
+•	LCD button (no) → pin 4
+•	LED control button (yes) → A0
+3️- Grove RGB LCD
+•	SDA → A4, SCL → A5
+•	VCC → 5V, GND → GND
+4️-  LEDs
+•	Pins 5,6,7,12,13 → 220 Ω resistor → Anode of LED (long leg)
+•	Cathode (short leg) → GND
+ How Everything Works Together
+1.	Stepper motor rotates CW or CCW depending on buttons 2 & 3.
+2.	LCD shows a default message. Pressing button 4 shows "Invalid answer" for 2 seconds.
+3.	LEDs start ON. Pressing button A0 turns off one LED per press.
+4.	When all LEDs are OFF → “Game over / monster biased” appears for 3 seconds.
+5.	Then “restarting game…” shows for 2 seconds, all LEDs reset ON, and default LCD message returns.
+6.	Stepper motor can run anytime during the game, except during the LCD messages if you want to block it.
